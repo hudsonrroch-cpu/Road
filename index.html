@@ -249,6 +249,7 @@ table.calc td:last-child{text-align:right;font-variant-numeric:tabular-nums;font
   .screen-grid{display:grid;grid-template-columns:minmax(360px,1fr) minmax(420px,1.15fr);gap:26px;align-items:start}
   #mapStep{height:min(52vh,420px)}
   .result-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:24px;align-items:start}
+
   .hero-result .money{font-size:72px}
   .nav{padding-bottom:14px}
 }
@@ -257,6 +258,21 @@ table.calc td:last-child{text-align:right;font-variant-numeric:tabular-nums;font
   h2.step-title{font-size:22px}
   #mapStep{height:min(46vh,320px)}
 }
+  .ig{display:flex;align-items:center;gap:14px;margin-top:18px;padding:12px 14px;
+      border:1px solid var(--line);border-radius:16px;background:var(--surface2);
+      text-decoration:none;color:inherit;min-height:64px;transition:transform .12s ease,border-color .2s}
+  .ig:active{transform:scale(.985)}
+  .ig:hover{border-color:#c13584}
+  .ig-av{width:46px;height:46px;border-radius:50%;flex:0 0 46px;display:grid;place-items:center;
+         font-weight:800;font-size:20px;color:#fff;letter-spacing:.5px;
+         background:linear-gradient(45deg,#f9ce34,#ee2a7b 52%,#6228d7);
+         box-shadow:0 0 0 2px rgba(255,255,255,.18) inset;overflow:hidden}
+  .ig-av img{width:100%;height:100%;object-fit:cover;display:block}
+  .ig-tx{flex:1;min-width:0}
+  .ig-nm{font-weight:800;font-size:16.5px;line-height:1.2;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .ig-ct{font-size:14.5px;color:var(--muted);line-height:1.25;margin-top:2px}
+  .ig-gl{width:30px;height:30px;flex:0 0 30px}
+  @media (max-width:760px){ .ig-ct{font-size:14px} }
 </style>
 </head>
 <body>
@@ -427,6 +443,23 @@ table.calc td:last-child{text-align:right;font-variant-numeric:tabular-nums;font
           </table>
           <div id="calcMsg" class="status" role="status" aria-live="polite"></div>
           <button class="btn" id="btnRestart" type="button" style="margin-top:18px">Nova viagem</button>
+          <a class="ig" id="igLink" href="https://www.instagram.com/huds_creator/" target="_blank" rel="noopener"
+             aria-label="Instagram @huds_creator — clique, siga, curta e compartilhe">
+            <span class="ig-av" id="igAv" aria-hidden="true">H</span>
+            <div class="ig-tx">
+              <div class="ig-nm">huds_creator</div>
+              <div class="ig-ct">Clique aqui, siga, curta e compartilhe</div>
+            </div>
+            <svg class="ig-gl" viewBox="0 0 24 24" aria-hidden="true">
+              <defs><linearGradient id="igg" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#f9ce34"/><stop offset=".5" stop-color="#ee2a7b"/>
+                <stop offset="1" stop-color="#6228d7"/></linearGradient></defs>
+              <rect x="2.6" y="2.6" width="18.8" height="18.8" rx="5.4" fill="none"
+                    stroke="url(#igg)" stroke-width="2.1"/>
+              <circle cx="12" cy="12" r="4.3" fill="none" stroke="url(#igg)" stroke-width="2.1"/>
+              <circle cx="17.4" cy="6.6" r="1.35" fill="url(#igg)"/>
+            </svg>
+          </a>
         </div>
       </div>
     </section>
