@@ -1,1 +1,6 @@
-IyBSb2FkCgpBcHAgZGUgY3VzdG8gZGUgdmlhZ2VtLgpodHRwczovL2h1ZHNvbnJyb2NoLWNwdS5naXRodWIuaW8vUm9hZC8K
+# Road
+
+Calculadora de custo de viagem — app HTML autocontido (português), com base de preços ANP embutida.
+
+App: https://hudsonrroch-cpu.github.io/Road/
+Espelho: https://cdn.jsdelivr.net/gh/hudsonrroch-cpu/Road@main/index.html
